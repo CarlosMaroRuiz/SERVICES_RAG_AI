@@ -80,3 +80,4 @@ app/features
 app/shared
 
 test_streaming.html
+.env
